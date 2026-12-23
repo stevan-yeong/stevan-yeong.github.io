@@ -1,0 +1,797 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>78map喷泉_78map喷泉攻略_78map喷泉水景</title>
+<meta name="description" content="78map喷泉是集音乐喷泉设计与水景艺术于一体的品牌，提供78map喷泉设计方案、设备选型与维护服务，覆盖城市广场、商业综合体与水秀演出现场。">
+<meta name="keywords" content="78map喷泉,78map喷泉水景,78map喷泉设计,音乐喷泉水秀,水景艺术">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.78map-fountain.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="78map喷泉_78map喷泉攻略_78map喷泉水景">
+<meta property="og:description" content="78map喷泉专注音乐喷泉与水景艺术设计，从方案创意到落地运维，呈现可视化的水舞光影体验。">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "78map喷泉",
+  "alternateName": "78map喷泉水景",
+  "url": "https://www.78map-fountain.example/",
+  "description": "78map喷泉专注音乐喷泉设计与水景艺术落地，服务城市广场、商业综合体、文旅街区与酒店庭院。",
+  "foundingDate": "2016-05-18",
+  "areaServed": "中国大陆",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-400-078-7800",
+    "contactType": "商务咨询",
+    "availableLanguage": "zh-CN"
+  },
+  "sameAs": ["https://www.78map-fountain.example/"]
+}
+</script>
+<style>
+:root{
+  --brand:#0e6f7d;
+  --brand-dark:#084c56;
+  --brand-light:#3fb3bf;
+  --accent:#f08a4b;
+  --accent-soft:#ffd9c0;
+  --ink:#14262b;
+  --ink-2:#42585f;
+  --line:#d8e4e7;
+  --bg:#f4f9fa;
+  --bg-2:#e8f2f4;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(14,111,125,.12);
+  --shadow-lg:0 18px 50px rgba(8,76,86,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{color:var(--accent)}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;font-weight:700}
+h1{font-size:clamp(1.8rem,4.2vw,3.1rem);letter-spacing:.5px}
+h2{font-size:clamp(1.45rem,2.6vw,2.1rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.3rem)}
+p{margin:0 0 1em}
+ul{margin:0;padding-left:1.2em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--accent-soft);color:var(--ink)}
+.wrap{width:min(1160px,92%);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:200}
+.skip:focus{left:1rem;top:1rem}
+
+/* Header */
+.header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.5rem;
+  font-size:1.25rem;font-weight:800;color:var(--brand-dark);letter-spacing:.5px;
+}
+.logo-dot{
+  width:34px;height:34px;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,#8fe3ea,var(--brand) 62%,var(--brand-dark));
+  box-shadow:0 0 0 3px rgba(63,179,191,.22),inset 0 -6px 10px rgba(8,76,86,.35);
+  flex:0 0 auto;
+}
+.nav-toggle{
+  display:none;background:var(--bg-2);border:1px solid var(--line);color:var(--brand-dark);
+  border-radius:10px;padding:.45rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav-links{display:flex;align-items:center;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav-links a{display:block;padding:.45rem .8rem;border-radius:10px;color:var(--ink-2);font-size:.95rem;font-weight:600}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--bg-2);color:var(--brand-dark)}
+.nav-cta{background:var(--brand);color:#fff!important;margin-left:.4rem}
+.nav-cta:hover{background:var(--brand-dark)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#eaf6f7 0%,#d6ebee 42%,#c5e2e7 100%);
+  padding:clamp(2.4rem,6vw,5rem) 0 clamp(2rem,5vw,4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -30% -10%;height:70%;
+  background:radial-gradient(ellipse at 50% 100%,rgba(63,179,191,.35),transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:rgba(255,255,255,.8);border:1px solid #bfeef2;
+  color:var(--brand-dark);font-size:.82rem;font-weight:700;
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;letter-spacing:.5px;
+}
+.hero p.lead{font-size:clamp(1rem,1.35vw,1.12rem);color:var(--ink-2);max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.7rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(14,111,125,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.85);color:var(--brand-dark);border-color:#a8dde3}
+.btn-ghost:hover{background:#fff;transform:translateY(-2px)}
+.hero-media{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg)}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.94);
+  border-radius:14px;padding:.6rem .9rem;font-size:.82rem;font-weight:700;color:var(--brand-dark);
+  box-shadow:var(--shadow);
+}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem;max-width:520px}
+.stat{background:rgba(255,255,255,.78);border:1px solid #cbe8ec;border-radius:14px;padding:.8rem .6rem;text-align:center}
+.stat strong{display:block;font-size:clamp(1.15rem,2.4vw,1.6rem);color:var(--brand-dark)}
+.stat span{font-size:.78rem;color:var(--ink-2)}
+
+/* Sections */
+.section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section.alt{background:var(--bg-2)}
+.sec-head{max-width:70ch;margin-bottom:2rem}
+.sec-head .kicker{color:var(--accent);font-weight:800;font-size:.85rem;letter-spacing:1.5px;text-transform:uppercase}
+.sec-head p{color:var(--ink-2)}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#a9dfe5}
+.card img{aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1.1rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column}
+.card-body h3{margin-bottom:.4rem;color:var(--brand-dark)}
+.card-body p{color:var(--ink-2);font-size:.94rem;margin-bottom:.9rem}
+.tagline{font-size:.78rem;font-weight:700;color:var(--accent)}
+.card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-top:.7rem;border-top:1px dashed var(--line)}
+
+/* Like button */
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;background:var(--bg);
+  border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem;
+  font-size:.85rem;font-weight:700;color:var(--ink-2);cursor:pointer;transition:all .18s ease;
+}
+.like-btn:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.like-btn.liked{background:#fdece2;border-color:var(--accent);color:#b85b1d}
+.like-btn .heart{transition:transform .2s ease}
+.like-btn.liked .heart{transform:scale(1.25)}
+
+/* Filter / search */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.4rem 1rem;font-size:.88rem;font-weight:700;color:var(--ink-2);cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{flex:1;min-width:200px;display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem}
+.search-box input{border:0;outline:0;flex:1;font-size:.9rem;padding:.25rem 0;background:transparent;color:var(--ink)}
+.search-box input::placeholder{color:#93a9af}
+.no-result{display:none;padding:1.6rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* Feature list */
+.feature-list{display:grid;grid-template-columns:1fr 1fr;gap:1rem;list-style:none;padding:0}
+.feature-list li{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;
+  display:flex;gap:.8rem;align-items:flex-start;
+}
+.feature-list .num{
+  flex:0 0 auto;width:32px;height:32px;border-radius:10px;background:var(--brand);
+  color:#fff;font-weight:800;font-size:.9rem;display:grid;place-items:center;
+}
+.feature-list strong{display:block;color:var(--brand-dark);font-size:.98rem}
+.feature-list span{font-size:.88rem;color:var(--ink-2)}
+
+/* Split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow)}
+.split .kicker{color:var(--accent);font-weight:800;font-size:.85rem;letter-spacing:1.5px}
+
+/* Process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  position:relative;counter-increment:step;
+}
+.step::before{
+  content:counter(step,decimal-leading-zero);display:block;font-size:1.5rem;font-weight:800;
+  color:var(--brand-light);margin-bottom:.4rem;letter-spacing:1px;
+}
+.step h3{font-size:1rem;color:var(--brand-dark);margin-bottom:.3rem}
+.step p{font-size:.88rem;color:var(--ink-2);margin:0}
+
+/* Quote / trust */
+.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.trust-item{background:linear-gradient(160deg,#fff,#f0f8f9);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.trust-item blockquote{margin:0 0 .8rem;font-size:.95rem;color:var(--ink)}
+.trust-item cite{font-style:normal;font-size:.82rem;color:var(--ink-2);font-weight:700}
+.rating{color:var(--accent);letter-spacing:2px;font-size:.9rem;margin-bottom:.5rem}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--brand-dark);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q .arrow{transition:transform .22s ease;color:var(--accent);font-size:1.1rem}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.1rem}
+.faq-a p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* Newsletter / CTA */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 55%,#1899a8);
+  color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,3rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:#d5f1f5}
+.cta-form{display:flex;flex-wrap:wrap;gap:.6rem}
+.cta-form input{
+  flex:1;min-width:170px;padding:.75rem 1rem;border-radius:999px;border:0;font-size:.92rem;
+  background:rgba(255,255,255,.94);color:var(--ink);font-family:inherit;
+}
+.cta-form button{background:var(--accent);color:#fff;border:0;border-radius:999px;padding:.75rem 1.4rem;font-weight:800;cursor:pointer;font-family:inherit;transition:background .18s ease}
+.cta-form button:hover{background:#d9733a}
+
+/* Footer */
+.footer{background:#0b3b44;color:#bcd9de;padding:clamp(2rem,5vw,3rem) 0 1.4rem;margin-top:clamp(2rem,5vw,4rem)}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.footer a{color:#bcd9de;font-size:.9rem}
+.footer a:hover{color:#fff}
+.footer .logo{color:#fff}
+.footer-bottom{margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.14);font-size:.82rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .25s ease;z-index:300;box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{position:fixed;inset:0;background:rgba(10,40,46,.55);display:grid;place-items:center;padding:1.2rem;opacity:0;pointer-events:none;transition:opacity .22s ease;z-index:400}
+.modal.show{opacity:1;pointer-events:auto}
+.modal-card{background:#fff;border-radius:18px;max-width:440px;width:100%;padding:1.6rem;box-shadow:var(--shadow-lg);transform:translateY(14px);transition:transform .22s ease}
+.modal.show .modal-card{transform:translateY(0)}
+.modal-card h3{color:var(--brand-dark)}
+.modal-card p{font-size:.93rem;color:var(--ink-2)}
+.modal-close{margin-top:.6rem;width:100%}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:all .25s ease;z-index:250;box-shadow:var(--shadow);
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .trust{grid-template-columns:1fr}
+}
+@media (max-width:820px){
+  .nav-toggle{display:block}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem .9rem 1rem;
+    box-shadow:var(--shadow);display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .6rem}
+  .nav-cta{margin-left:0;text-align:center;margin-top:.3rem}
+  .header{position:sticky}
+  .hero-grid,.split,.cta-band,.grid-2{grid-template-columns:1fr}
+  .feature-list{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+  .grid-3{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .hero-stats .stat:last-child{grid-column:1/-1}
+  .filter-bar{align-items:stretch}
+  .search-box{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="78map喷泉首页"><span class="logo-dot" aria-hidden="true"></span>78map喷泉</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">品牌解读</a></li>
+        <li><a href="#works">水景作品</a></li>
+        <li><a href="#system">系统能力</a></li>
+        <li><a href="#process">合作流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a class="nav-cta" href="#contact">预约方案</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">音乐喷泉 · 水景艺术 · 光影水秀</span>
+        <h1>78map喷泉：让水、光与旋律在同一画面里对话</h1>
+        <p class="lead">78map喷泉长期深耕音乐喷泉水秀与城市景观水景，从创意概念、水力计算、灯光编程到现场运维，形成一套可落地、可复现、可持续的水景艺术方法。无论是城市广场的开场水舞，还是商业综合体的节点氛围，78map喷泉都以稳定工程与细腻美学并重。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看水景作品</a>
+          <a class="btn btn-ghost" href="#contact">获取78map喷泉方案</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>320+</strong><span>落地水景项目</span></div>
+          <div class="stat"><strong>18</strong><span>省份服务覆盖</span></div>
+          <div class="stat"><strong>9.6</strong><span>客户综合评分</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=70" alt="78map喷泉夜间音乐喷泉水秀在广场水面上形成多层水柱与灯光">
+        <span class="hero-badge">夜秀模式 · 78map喷泉水舞序列</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">About 78map</span>
+        <h2>78map喷泉是什么：一套围绕水景艺术展开的品牌体系</h2>
+        <p>78map喷泉并不是单一设备供应商的名字，而是一整套围绕“水”展开的创作与工程体系。它把音乐喷泉、旱喷广场、水幕投影、雾森系统与夜间灯光控制放在同一张设计图里统筹，让水景在白天是景观、在夜晚是舞台。78map喷泉的设计语言强调水的节律：高低错落的层流、干式喷泉的节奏点、雾森的呼吸感，都需要在时间轴上被精确安排，才能形成让观众记住的现场体验。</p>
+      </div>
+      <div class="split">
+        <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=900&q=70" alt="78map喷泉白天水景池与广场阶地结合的公共空间实景">
+        <div>
+          <h3>以场景为起点，而不是以设备为起点</h3>
+          <p>每一个78map喷泉水景项目都从场地人流、风向、视线高差与夜间照明条件开始推演。广场需要的是可停留的观赏面，商业体需要的是短促有力的节奏段落，文旅街区则更强调叙事与连续变化。78map喷泉把这些需求翻译成喷头选型、水泵功率、水型组合与音乐编排参数，再交由施工图与现场调试验证。</p>
+          <p>在水景实施中，78map喷泉坚持“可维护优先”的原则：喷头检修口、水泵房通风、冬季排水与防冻排空路径都在设计阶段写清楚。水景的美感往往在落成后的三年才真正接受考验，稳定运行与低维护成本，才是78map喷泉长期被客户认可的原因。</p>
+          <p>同时，78map喷泉建立了完善的水景艺术资料库，把不同水型的动作参数、灯光色温搭配与音乐段落对应关系记录成可检索的档案，让新项目能够站在既有经验上继续优化，而不是从零试错。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="works">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Selected Works</span>
+        <h2>78map喷泉水景作品：从广场水舞到庭院细水</h2>
+        <p>以下为78map喷泉在不同场景中的代表实践。可用标签筛选，也可在搜索框中输入场景或水型关键词，即时查看匹配的项目。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="chips" role="group" aria-label="水景项目标签筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="广场">广场水舞</button>
+          <button class="chip" data-filter="商业">商业综合体</button>
+          <button class="chip" data-filter="文旅">文旅街区</button>
+          <button class="chip" data-filter="庭院">酒店庭院</button>
+        </div>
+        <label class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="workSearch" placeholder="搜索水型、场景或关键词" aria-label="搜索水景作品">
+        </label>
+      </div>
+
+      <div class="grid-3" id="workGrid">
+        <article class="card" data-cat="广场" data-keywords="广场 音乐喷泉 层流 矩阵 夜秀">
+          <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=700&q=70" alt="78map喷泉在城市广场打造的高层流音乐喷泉水舞">
+          <div class="card-body">
+            <span class="tagline">广场水舞</span>
+            <h3>城市广场矩阵水舞</h3>
+            <p>以矩阵喷头构成可编程水幕墙，配合低频鼓点形成齐整的垂直水线，节庆模式追加高空水柱与激光水幕联动，形成广场级视觉焦点。</p>
+            <div class="card-foot">
+              <span style="font-size:.8rem;color:var(--ink-2)">音乐喷泉 · 广场</span>
+              <button class="like-btn" data-like><span class="heart" aria-hidden="true">♥</span><span class="like-count">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="商业" data-keywords="商业 综合体 旱喷 互动 灯光">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=700&q=70" alt="78map喷泉为商业综合体设计的旱地互动喷泉与夜间灯光">
+          <div class="card-body">
+            <span class="tagline">商业综合体</span>
+            <h3>下沉广场旱地互动喷泉</h3>
+            <p>采用可踩踏格栅与隐藏式喷头，白天为通行广场、夜晚转为水舞舞台；儿童与人群靠近触发即时水柱变化，提升停留时长与社交传播。</p>
+            <div class="card-foot">
+              <span style="font-size:.8rem;color:var(--ink-2)">旱喷 · 互动水景</span>
+              <button class="like-btn" data-like><span class="heart" aria-hidden="true">♥</span><span class="like-count">96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="文旅" data-keywords="文旅 街区 水幕 投影 叙事">
+          <img src="https://images.unsplash.com/photo-1501594907352-04cda38ebc29?auto=format&fit=crop&w=700&q=70" alt="78map喷泉在文旅街区水面呈现水幕投影与音乐水舞">
+          <div class="card-body">
+            <span class="tagline">文旅街区</span>
+            <h3>河道水幕叙事水秀</h3>
+            <p>利用河道自然水面组织分段水型，水幕投影承担故事主线，喷泉段落承担情绪节奏，观众沿岸线分散站立，形成流动式的观演体验。</p>
+            <div class="card-foot">
+              <span style="font-size:.8rem;color:var(--ink-2)">水幕投影 · 文旅</span>
+              <button class="like-btn" data-like><span class="heart" aria-hidden="true">♥</span><span class="like-count">154</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="庭院" data-keywords="庭院 酒店 镜面 静水 雾森">
+          <img src="https://images.unsplash.com/photo-1563911302283-d2bc129e7570?auto=format&fit=crop&w=700&q=70" alt="78map喷泉在酒店庭院中设计的镜面静水与雾森水景">
+          <div class="card-body">
+            <span class="tagline">酒店庭院</span>
+            <h3>庭院镜面静水与雾森</h3>
+            <p>低噪声循环水沿镜面水盘缓缓溢流，边缘配置雾森系统，风起时水雾贴近步道，营造安静克制的东方氛围，适合高端酒店与会所庭院。</p>
+            <div class="card-foot">
+              <span style="font-size:.8rem;color:var(--ink-2)">镜面水景 · 庭院</span>
+              <button class="like-btn" data-like><span class="heart" aria-hidden="true">♥</span><span class="like-count">73</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="广场" data-keywords="广场 跳泉 节奏 儿童">
+          <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=700&q=70" alt="78map喷泉的跳跃喷泉水柱随音乐节奏起落">
+          <div class="card-body">
+            <span class="tagline">广场水舞</span>
+            <h3>节奏跳跃喷泉序列</h3>
+            <p>以跳跃泉与跑泉交替，沿广场中轴形成会移动的水柱节奏；配合灯光频闪，远距离也能辨识节奏变化，适合街区入口与中庭。</p>
+            <div class="card-foot">
+              <span style="font-size:.8rem;color:var(--ink-2)">跑泉 · 节奏水景</span>
+              <button class="like-btn" data-like><span class="heart" aria-hidden="true">♥</span><span class="like-count">88</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="商业" data-keywords="商业 综合体 雾森 冷雾 门厅">
+          <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=700&q=70" alt="78map喷泉在商业综合体入口的雾森水景降温与氛围营造">
+          <div class="card-body">
+            <span class="tagline">商业综合体</span>
+            <h3>入口雾森降温水景带</h3>
+            <p>沿主入口线性布置雾森与浅水盘，夏季形成局部降温带，视觉上柔化硬质铺装边界；夜间叠加暖白灯光，让入口更具亲和力。</p>
+            <div class="card-foot">
+              <span style="font-size:.8rem;color:var(--ink-2)">雾森 · 入口水景</span>
+              <button class="like-btn" data-like><span class="heart" aria-hidden="true">♥</span><span class="like-count">61</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的78map喷泉水景作品，请更换关键词或选择其他标签。</p>
+    </div>
+  </section>
+
+  <section class="section" id="system">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Capability</span>
+        <h2>78map喷泉的系统能力：水、光、声、控四线并行</h2>
+        <p>音乐喷泉的关键不在单一设备，而在四条线索的协同：水的动力与流态、光的色温与角度、声的频段与混响、控的时序与同步。78map喷泉把这四条线拆解成可检查的技术清单，逐项在图纸阶段完成确认。</p>
+      </div>
+      <ul class="feature-list">
+        <li><span class="num">01</span><div><strong>水力与水泵选型</strong><span>依据扬程、流量与喷头阻力曲线匹配水泵，保留合理余量，避免长期满负荷运行带来的能耗与噪声问题。</span></div></li>
+        <li><span class="num">02</span><div><strong>水型编排与序列管理</strong><span>把层流、矩阵、跑泉、雾化、水幕等基础水型做成可组合的模块，再按音乐段落编排成可复用的水舞序列。</span></div></li>
+        <li><span class="num">03</span><div><strong>水下灯光与色温控制</strong><span>采用防护等级可靠的水下灯具，控制色温从冷白到暖金的过渡，避免水柱被过饱和颜色覆盖而失去层次。</span></div></li>
+        <li><span class="num">04</span><div><strong>控制柜与同步时序</strong><span>音乐、灯光与水泵联动由统一时序控制，支持日常模式、节庆模式与夜间节能模式切换，现场一键调用。</span></div></li>
+        <li><span class="num">05</span><div><strong>水质循环与过滤</strong><span>配置循环过滤与定期换水方案，抑制藻类与悬浮物，保证夜间灯光穿过水体时仍然通透清晰。</span></div></li>
+        <li><span class="num">06</span><div><strong>冬季排空与安全防护</strong><span>所有管路预留排空坡度与检修阀门，喷头区域设置防滑与警示，旱喷地面完成防漏电与紧急停止设计。</span></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section alt" id="process">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Process</span>
+        <h2>与78map喷泉合作：四步把水景从想法落到现场</h2>
+        <p>水景项目的复杂度往往被低估。78map喷泉用清晰的推进节奏，把每一次确认都落在可核对的成果物上，减少后期返工。</p>
+      </div>
+      <div class="steps">
+        <div class="step"><h3>现场诊断</h3><p>踏勘场地高差、风向、人流动线与供电条件，形成基础条件记录，明确水景可落位范围。</p></div>
+        <div class="step"><h3>概念与序列</h3><p>输出水型草图、夜间效果示意与音乐段落结构，确定78map喷泉的设计主调与预算区间。</p></div>
+        <div class="step"><h3>深化与施工</h3><p>完成水力计算、设备清册、管路图与控制逻辑，进场后按节点报验，保障水舞效果与图纸一致。</p></div>
+        <div class="step"><h3>调试与运维</h3><p>现场编程水舞序列，培训运维人员操作控制柜，提供易损件清单与季节切换建议。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="voice">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Client Voice</span>
+        <h2>来自现场的反馈：78map喷泉让水景真正被使用</h2>
+        <p>水景交付之后是否被频繁观看、是否容易维护，是78map喷泉最关心的两个指标。</p>
+      </div>
+      <div class="trust">
+        <div class="trust-item">
+          <div class="rating" aria-label="五星评价">★★★★★</div>
+          <blockquote>广场水舞开放后，晚间人流明显向水景一侧聚集。78map喷泉的序列编排有起伏，不会看两分钟就腻。</blockquote>
+          <cite>— 某城市中心广场运营负责人</cite>
+        </div>
+        <div class="trust-item">
+          <div class="rating" aria-label="五星评价">★★★★★</div>
+          <blockquote>旱喷互动区域很受家庭客群欢迎，地面积水控制得住。78map喷泉在防滑和检修口细节上考虑得比较周全。</blockquote>
+          <cite>— 商业综合体工程部主管</cite>
+        </div>
+        <div class="trust-item">
+          <div class="rating" aria-label="五星评价">★★★★★</div>
+          <blockquote>庭院静水与雾森的效果比效果图更耐看，运行噪声低。维护人员按78map喷泉提供的清单做季节切换，很省心。</blockquote>
+          <cite>— 度假酒店景观顾问</cite>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于78map喷泉的常见问题</h2>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">78map喷泉水景项目一般需要多长周期？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>从概念确认到现场开放，中小型旱喷或庭院水景通常需要 6 至 10 周；含水幕投影与复杂音乐编排的广场水秀，周期会延长到 12 至 18 周。具体时长受设备交期与现场土建进度影响，78map喷泉会在方案阶段给出节点表。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">北方冬季水景如何处理，会不会冻裂管路？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>78map喷泉在设计中预留排空坡度、最低点泄水阀与伴热接口，入冬前按清单完成排空与吹扫即可。旱喷区域会关闭循环并做表面防护，避免冻胀对铺装和喷头造成影响。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">音乐喷泉的噪声会不会影响周边居民？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>噪声主要来自水泵与落水声。78map喷泉通过水泵减振基础、低流速管径设计与扬声器指向控制来降低影响，同时提供夜间时段与音量上限的配置建议，让水舞在合适的范围释放。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">后期能否增加新的水舞曲目或调整水型？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。78map喷泉的控制系统支持序列编辑，新增曲目只需按既有水型模块重新编排时序与灯光段落。若需增加喷头或灯具，则需评估水泵余量与管路条件后再实施。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">水景水质如何保持，维护成本高吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常规配置为循环过滤加定期补水换水，配合投药与滤网清洗即可维持通透度。78map喷泉会在交付时提供月度检查表，把滤芯更换、喷头清理与灯光检测列为固定项，避免小故障累积成大修。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把你的场地条件发给78map喷泉</h2>
+          <p>告诉我们场地位置、面积、预期水型与开放时段，78map喷泉将在一个工作日内给出初步可行性与预算区间建议。你也可以直接致电 400-078-7800 沟通。</p>
+        </div>
+        <form class="cta-form" id="ctaForm" novalidate>
+          <input type="email" id="ctaEmail" placeholder="填写邮箱，接收方案资料" aria-label="邮箱地址" required>
+          <button type="submit">预约方案</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="logo"><span class="logo-dot" aria-hidden="true"></span>78map喷泉</div>
+        <p style="font-size:.88rem">专注音乐喷泉与水景艺术的设计、施工与运维，让每一处水面都有可被记住的节律。</p>
+      </div>
+      <div>
+        <h4>78map喷泉业务</h4>
+        <ul>
+          <li><a href="#works">广场水舞设计</a></li>
+          <li><a href="#works">旱喷互动水景</a></li>
+          <li><a href="#system">水舞序列编排</a></li>
+          <li><a href="#system">水景运维支持</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解78map</h4>
+        <ul>
+          <li><a href="#about">品牌解读</a></li>
+          <li><a href="#process">合作流程</a></li>
+          <li><a href="#voice">现场反馈</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与分享</h4>
+        <ul>
+          <li><a href="tel:4000787800">400-078-7800</a></li>
+          <li><a href="mailto:hello@78map-fountain.example">hello@78map-fountain.example</a></li>
+          <li><a href="#top" id="shareLink">复制本页链接</a></li>
+          <li><a href="#contact">预约现场踏勘</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 78map喷泉 · 音乐喷泉水景艺术</span>
+      <span>水景设计 · 水舞编排 · 灯光同步 · 运维支持</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <h3 id="modalTitle">已收到你的关注</h3>
+    <p id="modalText">78map喷泉方案顾问将在工作日内与你联系，并附上适合你场地条件的水景建议。</p>
+    <button class="btn btn-primary modal-close" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Like buttons */
+  var likes = document.querySelectorAll('[data-like]');
+  likes.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        countEl.textContent = n - 1;
+      } else {
+        btn.classList.add('liked');
+        countEl.textContent = n + 1;
+        showToast('已为这个78map喷泉水景点赞');
+      }
+    });
+  });
+
+  /* Filter + search */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workGrid .card'));
+  var searchInput = document.getElementById('workSearch');
+  var noResult = document.getElementById('noResult');
+  var activeFilter = 'all';
+
+  function applyFilters(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var kw = (card.getAttribute('data-keywords') + ' ' + card.textContent).toLowerCase();
+      var matchCat = (activeFilter === 'all') || (cat === activeFilter);
+      var matchQ = (!q) || kw.indexOf(q) > -1;
+      var show = matchCat && matchQ;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+  searchInput.addEventListener('input', applyFilters);
+
+  /* FAQ */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* Copy link */
+  var shareLink = document.getElementById('shareLink');
+  shareLink.addEventListener('click', function(e){
+    e.preventDefault();
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制，可分享给同事查看78map喷泉');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* CTA form + modal */
+  var modal = document.getElementById('modal');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(title, text){
+    document.getElementById('modalTitle').textContent = title;
+    document.getElementById('modalText').textContent = text;
+    modal.classList.add('show');
+  }
+  function closeModal(){ modal.classList.remove('show'); }
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) closeModal();
+  });
+
+  var ctaForm = document.getElementById('ctaForm');
+  var ctaEmail = document.getElementById('ctaEmail');
+  ctaForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (ctaEmail.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      showToast('请填写有效的邮箱地址');
+      ctaEmail.focus();
+      return;
+    }
+    openModal('已收到你的关注', '方案资料将发送至 ' + v + '，78map喷泉顾问会结合你的场地条件补充建议。');
+    ctaForm.reset();
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
